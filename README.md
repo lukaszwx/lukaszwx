@@ -17,10 +17,6 @@ I build web and mobile applications with JavaScript and TypeScript. My projects 
 - **Web and mobile:** JavaScript, TypeScript, React, Next.js, React Native, and Expo
 - **APIs and data:** Node.js, Express, MongoDB, Supabase, Firebase, and Cloudflare D1
 
-## Education
-
-**Análise e Desenvolvimento de Sistemas** — UNINASSAU, conclusão prevista para dezembro de 2026.
-
 ## Contact
 
 Disponível para oportunidades de desenvolvimento júnior.
