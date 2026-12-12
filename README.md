@@ -1,24 +1,31 @@
+<div align="center">
+
 # Lucas Neves
 
-I build web and mobile applications with JavaScript and TypeScript. My projects include public-facing interfaces, administrative tools, and applications backed by APIs and databases.
+**Desenvolvimento web, mobile e 3D interativo**
 
-## Selected projects
+[Portfólio](https://meuportfolio-five.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lucas-neves-87888a404) · [E-mail](mailto:lukas.enginer7@gmail.com)
 
-| Project | What I built |
+</div>
+
+---
+
+Sou formado em Análise e Desenvolvimento de Sistemas. Trabalho com JavaScript e TypeScript em projetos que vão de cardápios digitais e painéis de administração a aplicativos mobile e experiências 3D no navegador.
+
+## Projetos em destaque
+
+| Projeto | O que desenvolvi |
 | --- | --- |
-| [Brasa Burger](https://github.com/lukaszwx/Brasa-Burguer) | A digital menu with a cart and an administrative panel using React, TypeScript, Drizzle, and Cloudflare D1. |
-| [AutoPrime Garage](https://github.com/lukaszwx/autoprime-garage) | An academic mobile project for managing vehicles with React Native, Expo, and Supabase. |
-| [TaskMind AI](https://github.com/lukaszwx/taskmind-ai) | A task manager with a React interface, an Express API, MongoDB persistence, and an OpenAI integration. |
-| [Sunset Stories](https://github.com/lukaszwx/Sunset_Stories) | A website with a public gallery and an administrative area backed by Firebase. |
-| [Porsche 3D Showroom](https://github.com/lukaszwx/porsche-3d-showroom) | A web experiment in interactive 3D using Next.js, Three.js, and GSAP. |
+| **[Brasa Burger](https://github.com/lukaszwx/Brasa-Burguer)** | Cardápio digital com carrinho e painel administrativo. |
+| **[Porsche 3D Showroom](https://github.com/lukaszwx/porsche-3d-showroom)** | Showroom interativo em 3D com animações em Three.js e GSAP. |
+| **[AutoPrime Garage](https://github.com/lukaszwx/autoprime-garage)** | Aplicativo acadêmico para gerenciamento de veículos, feito com React Native e Expo. |
+| **[TaskMind AI](https://github.com/lukaszwx/taskmind-ai)** | Gerenciador de tarefas com interface em React, API em Express e integração com a OpenAI. |
+| **[Sunset Stories](https://github.com/lukaszwx/Sunset_Stories)** | Galeria pública e painel para administrar o conteúdo com Firebase. |
 
-## Technical focus
+## Tecnologias
 
-- **Web and mobile:** JavaScript, TypeScript, React, Next.js, React Native, and Expo
-- **APIs and data:** Node.js, Express, MongoDB, Supabase, Firebase, and Cloudflare D1
-
-## Contact
-
-Disponível para oportunidades de desenvolvimento júnior.
-
-[LinkedIn](https://www.linkedin.com/in/lucas-neves-87888a404) | [Email](mailto:lukas.enginer7@gmail.com) | [Portfolio](https://meuportfolio-five.vercel.app/)
+| Área | Ferramentas |
+| --- | --- |
+| Web e mobile | JavaScript, TypeScript, React, Next.js, React Native e Expo |
+| APIs e dados | Node.js, Express, MongoDB, Supabase, Firebase e Cloudflare D1 |
+| 3D e animação | Three.js e GSAP |
